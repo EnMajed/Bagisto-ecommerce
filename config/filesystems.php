@@ -79,6 +79,8 @@ return [
 
     'links' => [
         public_path('storage') => storage_path('app/public'),
+        //هذا يقوم والكل بعمل نسخه او ربط ملف الاستورج الي موجود بالمكان الاخر وليس بداخل المشورع
+//        '/home/titcxola/public_html/storage' => storage_path('app/public'),
     ],
 
 ];
