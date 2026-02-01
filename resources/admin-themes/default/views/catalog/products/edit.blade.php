@@ -238,6 +238,7 @@
                                             'product'   => $product,
                                         ])
 
+
                                         <x-admin::form.control-group.error
                                             :control-name="$attribute->code . (in_array($attribute->type, ['multiselect', 'checkbox']) ? '[]' : '')"
                                         />
